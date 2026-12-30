@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ShortStop Free</string>
+    <string name="service_description">Detecta e interrompe vídeos curtos (Reels, Shorts, TikTok, Kwai) nos apps que você escolher. Não coleta, não grava e não envia nada: o app não tem acesso à internet.</string>
+</resources>
